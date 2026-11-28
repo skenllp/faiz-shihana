@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faiz &amp; Shihana — Nikkah Invitation</title>
+  <meta name="description"
+    content="With the blessings of Allah, we joyfully invite you to the Nikah of Faiz Mangool &amp; Shihana on Sunday, 10 January 2027 at 4:00 PM, Palladium Convention Center, Kanhangad." />
+
+  <!-- Open Graph (WhatsApp, Instagram, Facebook)
+       NOTE: replace https://faiz-shihana.example.com/ with the real site URL after deploying.
+       Crawlers (WhatsApp etc.) require absolute URLs for og:image. -->
+  <meta property="og:title" content="Faiz &amp; Shihana — Nikkah Invitation" />
+  <meta property="og:description"
+    content="Join us for our Nikah on Sunday, 10 January 2027 at 4:00 PM, Palladium Convention Center, Kanhangad." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://faiz-shihana.example.com/" />
+  <meta property="og:image" content="https://faiz-shihana.example.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:alt" content="Faiz &amp; Shihana Nikkah Invitation — 10 January 2027" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Faiz &amp; Shihana — Nikkah Invitation" />
+  <meta name="twitter:description" content="Nikah Ceremony • 10 January 2027 • 4:00 PM • Palladium Convention Center, Kanhangad" />
+  <meta name="twitter:image" content="https://faiz-shihana.example.com/og-image.jpg" />
+
+  <link rel="canonical" href="https://faiz-shihana.example.com/" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cinzel:wght@500;600&family=Great+Vibes&family=Mrs+Saint+Delafield&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@300;400;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="preload" as="image" href="assets/images/hero-bg.jpg" fetchpriority="high" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <meta name="theme-color" content="#2a0910" />
+</head>
+
+<body class="gate-active">
+
+  <!-- ===================== OPENING GATE ===================== -->
+  <div id="gate">
+    <div class="gate-image">
+      <img src="assets/images/hero-bg.jpg" alt="" fetchpriority="high" />
+    </div>
+    <div class="gate-fade"></div>
+    <div class="gate-vignette"></div>
+    <button type="button" id="gate-enter" class="gate-content" aria-label="Tap to open the invitation">
+      <span class="gate-corner tl"></span>
+      <span class="gate-corner tr"></span>
+      <span class="gate-corner bl"></span>
+      <span class="gate-corner br"></span>
+      <span class="gate-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</span>
+      <span class="gate-ornament">
+        <span class="gate-line"></span>
+        <span class="gate-diamond"></span>
+        <span class="gate-line"></span>
+      </span>
+      <span class="gate-label">Nikkah Invitation</span>
+      <span class="gate-names">Faiz &amp; Shihana</span>
+      <span class="gate-date">10 · 01 · 2027</span>
+      <span class="gate-tap">
+        <span class="gate-tap-ring"></span>
+        <span class="gate-tap-icon"><i class="fas fa-envelope-open-text" aria-hidden="true"></i></span>
+      </span>
+      <span class="gate-tap-text">Tap to Open Invitation</span>
+    </button>
+  </div>
+
+  <!-- ===================== GRAIN OVERLAY ===================== -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- ===================== MUSIC TOGGLE ===================== -->
+  <button type="button" id="musicToggle" class="music-toggle" aria-label="Play background music" aria-pressed="false">
+    <i class="fa-solid fa-music" aria-hidden="true"></i>
+  </button>
+
+  <audio id="bgMusic" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- ===================== SIDE NAV DOTS ===================== -->
+  <nav class="side-nav" aria-label="Section navigation">
+    <a href="#hero"       class="side-nav__dot" data-label="Welcome" aria-current="true"></a>
+    <a href="#couple"     class="side-nav__dot" data-label="Couple"></a>
+    <a href="#details"    class="side-nav__dot" data-label="Details"></a>
+    <a href="#countdown"  class="side-nav__dot" data-label="Countdown"></a>
+    <a href="#opening"    class="side-nav__dot" data-label="Invitation"></a>
+    <a href="#events"     class="side-nav__dot" data-label="Nikah"></a>
+    <a href="#gallery"    class="side-nav__dot" data-label="Gallery"></a>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" class="hero is-open">
+
+    <div class="hero__backdrop">
+      <img src="assets/images/hero-bg.jpg" alt="" class="hero__bg-photo" />
+      <div class="hero__gradient"></div>
+    </div>
+
+    <div class="hero__cover" id="heroCover" aria-hidden="true"></div>
+
+    <div class="hero__floaters" aria-hidden="true">
+      <span class="floater floater--1">✦</span>
+      <span class="floater floater--2">✦</span>
+      <span class="floater floater--3">✦</span>
+    </div>
+
+    <div class="hero__stage is-revealed" id="heroStage">
+      <div class="hero__reveal" id="heroReveal">
+        <p class="eyebrow reveal-item" data-reveal="1">Bismillāhir Raḥmānir Raḥīm</p>
+
+        <h1 class="hero__names reveal-item" data-reveal="2">
+          <span class="hero__name">Faiz Mangool</span>
+          <span class="hero__amp">&amp;</span>
+          <span class="hero__name">Shihana</span>
+        </h1>
+
+        <p class="script-line reveal-item" data-reveal="3">invite you to celebrate their Nikah</p>
+
+        <div class="hero__date reveal-item" data-reveal="4">
+          <span>10</span><em>·</em><span>01</span><em>·</em><span>2027</span>
+        </div>
+
+        <p class="hero__venue-line reveal-item" data-reveal="5">Sunday &nbsp;·&nbsp; 4:00 PM &nbsp;·&nbsp; Palladium Convention Center, Kanhangad</p>
+      </div>
+    </div>
+
+    <a href="#couple" class="scroll-cue is-visible" id="scrollCue" aria-label="Scroll to next section">
+      <span class="scroll-cue__stem"></span>
+      <span class="scroll-cue__text">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav-logo shimmer-gold">F &amp; S</div>
+  </nav>
+
+  <!-- ===== COUPLE ===== -->
+  <section id="couple">
+    <div class="couple-bg-pattern" aria-hidden="true"></div>
+    <div class="couple-content">
+      <span class="section-eyebrow" data-aos="fade-up">The Blessed Couple</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Groom &amp; Bride</h2>
+
+      <div class="ornament-divider" data-aos="fade-in" data-aos-delay="200">
+        <span class="ornament-line"></span>
+        <span class="ornament-flower">✿</span>
+        <span class="ornament-line right"></span>
+      </div>
+
+      <!-- Monogram frame. To use a real photo later, replace the .couple-monogram div with:
+           <img src="assets/images/couple.jpg" alt="Faiz Mangool and Shihana" loading="lazy" /> -->
+      <div class="couple-photo-single" data-aos="scale-in" data-aos-delay="100">
+        <div class="couple-photo-frame couple-photo-frame--single">
+          <div class="corner-ornament tl"></div>
+          <div class="corner-ornament tr"></div>
+          <div class="corner-ornament bl"></div>
+          <div class="corner-ornament br"></div>
+          <div class="couple-monogram" role="img" aria-label="Monogram of Faiz and Shihana">
+            <span class="couple-monogram__letters">F<i>&amp;</i>S</span>
+            <span class="couple-monogram__date">10 · 01 · 2027</span>
+          </div>
+        </div>
+        <p class="couple-photo-caption">Faiz &amp; Shihana</p>
+      </div>
+
+      <div class="ornament-divider" data-aos="fade-in" data-aos-delay="200">
+        <span class="ornament-line"></span>
+        <span class="ornament-flower">✿</span>
+        <span class="ornament-line right"></span>
+      </div>
+
+      <div class="parents-grid" style="margin-top:0;">
+        <!-- Groom -->
+        <div class="parents-card" data-aos="fade-right">
+          <p class="parents-card-title">Groom</p>
+          <span class="parents-card-name">Faiz Mangool</span>
+          <div class="parents-card-parent">
+            <strong>Son of</strong>
+            Hameed Mangool<br />&amp;<br />
+            Kadeeja
+          </div>
+          <p class="parents-card-address">
+            <i class="fas fa-location-dot" aria-hidden="true"></i>
+            Fazil Manzil, Vadakaramukku,<br />Kanhangad
+          </p>
+        </div>
+
+        <!-- Bride -->
+        <div class="parents-card" data-aos="fade-left">
+          <p class="parents-card-title">Bride</p>
+          <span class="parents-card-name">Shihana</span>
+          <div class="parents-card-parent">
+            <strong>Daughter of</strong>
+            Muhammed Saeed<br />&amp;<br />
+            Sabira
+          </div>
+          <p class="parents-card-address">
+            <i class="fas fa-location-dot" aria-hidden="true"></i>
+            Safa Marwa House, Kalluravi,<br />Kanhangad
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WEDDING DETAILS (3 CARDS) ===== -->
+  <section id="details">
+    <div class="details-content">
+      <span class="section-eyebrow" data-aos="fade-up">Save the Date</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Wedding Details</h2>
+
+      <div class="ornament-divider" data-aos="fade-in" data-aos-delay="200">
+        <span class="ornament-line"></span>
+        <span class="ornament-flower">✿</span>
+        <span class="ornament-line right"></span>
+      </div>
+
+      <div class="details-grid">
+        <article class="detail-card" data-aos="fade-up">
+          <div class="detail-card__icon"><i class="fa-regular fa-calendar" aria-hidden="true"></i></div>
+          <p class="detail-card__label">Date</p>
+          <p class="detail-card__day">Sunday</p>
+          <p class="detail-card__main">10 January 2027</p>
+          <p class="detail-card__foot">Wedding Day</p>
+        </article>
+
+        <article class="detail-card" data-aos="fade-up" data-aos-delay="120">
+          <div class="detail-card__icon"><i class="fa-regular fa-clock" aria-hidden="true"></i></div>
+          <p class="detail-card__label">Time</p>
+          <p class="detail-card__day">Nikah Ceremony</p>
+          <p class="detail-card__main">4:00 PM</p>
+          <p class="detail-card__foot">Ceremony</p>
+        </article>
+
+        <article class="detail-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="detail-card__icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+          <p class="detail-card__label">Venue</p>
+          <p class="detail-card__day">Palladium Convention Center</p>
+          <p class="detail-card__main">Kanhangad</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Palladium+Convention+Center+Kanhangad"
+            target="_blank" rel="noopener noreferrer" class="detail-card__link"
+            aria-label="View Palladium Convention Center, Kanhangad on Google Maps">View Map</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COUNTDOWN ===== -->
+  <section id="countdown">
+    <div class="countdown-bg" aria-hidden="true"></div>
+    <div class="countdown-content">
+      <span class="section-eyebrow" data-aos="fade-up">The Big Day</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+        Counting Down to Forever
+      </h2>
+
+      <div class="ornament-divider" data-aos="fade-in" data-aos-delay="200" style="justify-content:center;">
+        <span class="ornament-line" style="background:linear-gradient(90deg,transparent,var(--gold));"></span>
+        <span class="ornament-flower" style="color:var(--gold);">✿</span>
+        <span class="ornament-line right" style="background:linear-gradient(90deg,var(--gold),transparent);"></span>
+      </div>
+
+      <div class="countdown-grid" data-aos="fade-up" data-aos-delay="200" role="timer" aria-label="Countdown to 10 January 2027, 4:00 PM">
+        <div class="countdown-item">
+          <div class="countdown-box">
+            <span class="countdown-number" id="cd-days">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-box">
+            <span class="countdown-number" id="cd-hours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-box">
+            <span class="countdown-number" id="cd-minutes">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+        </div>
+        <div class="countdown-item">
+          <div class="countdown-box">
+            <span class="countdown-number" id="cd-seconds">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+
+      <p id="cd-note" class="countdown-note" data-aos="fade-up" data-aos-delay="400">
+        10th January 2027 &bull; 4:00 PM &bull; Palladium Convention Center, Kanhangad
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== INVITATION MESSAGE ===== -->
+  <section id="opening">
+    <div class="opening-bg-pattern" aria-hidden="true"></div>
+    <div class="opening-content">
+      <span class="section-eyebrow" data-aos="fade-up">The Union of Two Souls</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+        A Blessed Nikah Ceremony
+      </h2>
+
+      <p class="invite-bismillah" lang="ar" dir="rtl" data-aos="fade-up" data-aos-delay="150">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+
+      <div class="ornament-divider" data-aos="fade-in" data-aos-delay="200">
+        <span class="ornament-line"></span>
+        <span class="ornament-flower">✿</span>
+        <span class="ornament-line right"></span>
+      </div>
+
+      <div data-aos="fade-up" data-aos-delay="100">
+        <blockquote class="opening-quote">
+          <span class="opening-quote-arabic" lang="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا
+            لِّتَسْكُنُوا إِلَيْهَا</span>
+          "And of His signs is that He created for you from yourselves mates that you may find tranquility in them."
+          <br /><br />
+          <em>— Surah Ar-Rum 30:21</em>
+        </blockquote>
+      </div>
+
+      <div class="ornament-divider" data-aos="fade-in" data-aos-delay="300">
+        <span class="ornament-line"></span>
+        <span class="ornament-flower">✿</span>
+        <span class="ornament-line right"></span>
+      </div>
+
+      <p class="invite-text" data-aos="fade-up" data-aos-delay="200">
+        With the blessings of Allah (SWT) and with joyful hearts, together with our families, we invite you to
+        celebrate the Nikah of <strong>Faiz Mangool</strong> &amp; <strong>Shihana</strong>.
+      </p>
+      <p class="invite-text invite-text--soft" data-aos="fade-up" data-aos-delay="300">
+        Your presence and heartfelt duas would mean the world to us as we begin this blessed journey together.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== EVENTS ===== -->
+  <section id="events">
+    <div class="events-content">
+      <span class="section-eyebrow" data-aos="fade-up">Mark Your Calendar</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Wedding Celebration</h2>
+
+      <div class="ornament-divider" data-aos="fade-in" data-aos-delay="200">
+        <span class="ornament-line"></span>
+        <span class="ornament-flower">✿</span>
+        <span class="ornament-line right"></span>
+      </div>
+
+      <div class="events-grid events-single">
+        <div class="event-card" data-aos="fade-up">
+          <div class="event-icon">
+            <i class="fas fa-mosque" aria-hidden="true"></i>
+          </div>
+          <p class="event-type">Sacred Ceremony</p>
+          <h3 class="event-title">Nikah Ceremony</h3>
+
+          <div class="event-detail">
+            <div class="event-detail-icon">
+              <i class="fas fa-calendar" aria-hidden="true"></i>
+            </div>
+            <div class="event-detail-text">
+              <span class="event-detail-label">Date</span>
+              <span class="event-detail-value">Sunday, 10 January 2027</span>
+            </div>
+          </div>
+
+          <div class="event-detail">
+            <div class="event-detail-icon">
+              <i class="fas fa-clock" aria-hidden="true"></i>
+            </div>
+            <div class="event-detail-text">
+              <span class="event-detail-label">Time</span>
+              <span class="event-detail-value">4:00 PM</span>
+            </div>
+          </div>
+
+          <div class="event-detail">
+            <div class="event-detail-icon">
+              <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+            </div>
+            <div class="event-detail-text">
+              <span class="event-detail-label">Venue</span>
+              <span class="event-detail-value">Palladium Convention Center, Kanhangad</span>
+            </div>
+          </div>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=Palladium+Convention+Center+Kanhangad"
+            target="_blank" rel="noopener noreferrer" class="maps-btn"
+            aria-label="Open Nikah venue in Google Maps">
+            <i class="fas fa-map" aria-hidden="true"></i>
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY =====
+       Replace the files in assets/images/gallery/ (gallery-01.jpg … gallery-06.jpg) with the couple's
+       own photos (keep the same file names, ~1200px wide JPG) and update the alt text if you like. -->
+  <section id="gallery">
+    <div class="gallery-content">
+      <span class="section-eyebrow" data-aos="fade-up">Moments</span>
+      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Gallery</h2>
+
+      <div class="ornament-divider" data-aos="fade-in" data-aos-delay="200">
+        <span class="ornament-line"></span>
+        <span class="ornament-flower">✿</span>
+        <span class="ornament-line right"></span>
+      </div>
+
+      <div class="gallery-grid">
+        <button type="button" class="gallery-item gallery-item--tall" data-aos="fade-up" aria-label="Open photo 1">
+          <img src="assets/images/gallery/gallery-01.jpg" alt="Gallery photo 1" loading="lazy" width="800" height="1000" />
+        </button>
+        <button type="button" class="gallery-item" data-aos="fade-up" data-aos-delay="100" aria-label="Open photo 2">
+          <img src="assets/images/gallery/gallery-02.jpg" alt="Gallery photo 2" loading="lazy" width="800" height="600" />
+        </button>
+        <button type="button" class="gallery-item" data-aos="fade-up" data-aos-delay="200" aria-label="Open photo 3">
+          <img src="assets/images/gallery/gallery-03.jpg" alt="Gallery photo 3" loading="lazy" width="800" height="600" />
+        </button>
+        <button type="button" class="gallery-item" data-aos="fade-up" data-aos-delay="100" aria-label="Open photo 4">
+          <img src="assets/images/gallery/gallery-04.jpg" alt="Gallery photo 4" loading="lazy" width="800" height="600" />
+        </button>
+        <button type="button" class="gallery-item" data-aos="fade-up" data-aos-delay="200" aria-label="Open photo 5">
+          <img src="assets/images/gallery/gallery-05.jpg" alt="Gallery photo 5" loading="lazy" width="800" height="600" />
+        </button>
+        <button type="button" class="gallery-item gallery-item--tall" data-aos="fade-up" data-aos-delay="300" aria-label="Open photo 6">
+          <img src="assets/images/gallery/gallery-06.jpg" alt="Gallery photo 6" loading="lazy" width="800" height="1000" />
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button type="button" class="lightbox__close" aria-label="Close photo viewer">&times;</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" aria-label="Previous photo"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+    <img class="lightbox__img" src="" alt="" />
+    <button type="button" class="lightbox__nav lightbox__nav--next" aria-label="Next photo"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-pattern" aria-hidden="true"></div>
+    <div class="footer-content">
+      <p class="footer-names" data-aos="fade-up">
+        Faiz &amp; Shihana
+      </p>
+
+      <p class="footer-date" data-aos="fade-up" data-aos-delay="200">
+        10 January 2027
+      </p>
+
+      <div class="footer-divider" data-aos="fade-in" data-aos-delay="300"></div>
+
+      <p class="footer-bottom" data-aos="fade-in">
+        With love and blessings.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/countdown.js"></script>
+
+</body>
+
+</html>
