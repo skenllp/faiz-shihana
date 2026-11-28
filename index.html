@@ -9,14 +9,14 @@
     content="With the blessings of Allah, we joyfully invite you to the Nikah of Faiz Mangool &amp; Shihana on Sunday, 10 January 2027 at 4:00 PM, Palladium Convention Center, Kanhangad." />
 
   <!-- Open Graph (WhatsApp, Instagram, Facebook)
-       NOTE: replace https://faiz-shihana.example.com/ with the real site URL after deploying.
+       NOTE: URLs below assume the site is deployed at https://faiz-shihana.vercel.app/ — update if the domain changes.
        Crawlers (WhatsApp etc.) require absolute URLs for og:image. -->
   <meta property="og:title" content="Faiz &amp; Shihana — Nikkah Invitation" />
   <meta property="og:description"
     content="Join us for our Nikah on Sunday, 10 January 2027 at 4:00 PM, Palladium Convention Center, Kanhangad." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://faiz-shihana.example.com/" />
-  <meta property="og:image" content="https://faiz-shihana.example.com/og-image.jpg" />
+  <meta property="og:url" content="https://faiz-shihana.vercel.app/" />
+  <meta property="og:image" content="https://faiz-shihana.vercel.app/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/jpeg" />
@@ -26,9 +26,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Faiz &amp; Shihana — Nikkah Invitation" />
   <meta name="twitter:description" content="Nikah Ceremony • 10 January 2027 • 4:00 PM • Palladium Convention Center, Kanhangad" />
-  <meta name="twitter:image" content="https://faiz-shihana.example.com/og-image.jpg" />
+  <meta name="twitter:image" content="https://faiz-shihana.vercel.app/og-image.jpg" />
 
-  <link rel="canonical" href="https://faiz-shihana.example.com/" />
+  <link rel="canonical" href="https://faiz-shihana.vercel.app/" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -101,7 +101,7 @@
     <a href="#countdown"  class="side-nav__dot" data-label="Countdown"></a>
     <a href="#opening"    class="side-nav__dot" data-label="Invitation"></a>
     <a href="#events"     class="side-nav__dot" data-label="Nikah"></a>
-    <a href="#gallery"    class="side-nav__dot" data-label="Gallery"></a>
+    <!-- <a href="#gallery"    class="side-nav__dot" data-label="Gallery"></a> -->
   </nav>
 
   <!-- ===================== HERO ===================== -->
@@ -414,9 +414,10 @@
     </div>
   </section>
 
-  <!-- ===== GALLERY =====
+  <!-- GALLERY / MOMENTS SECTION (disabled)
+  [GALLERY — re-enable by removing the surrounding comment markers]
        Replace the files in assets/images/gallery/ (gallery-01.jpg … gallery-06.jpg) with the couple's
-       own photos (keep the same file names, ~1200px wide JPG) and update the alt text if you like. -->
+       own photos (keep the same file names, ~1200px wide JPG) and update the alt text if you like. 
   <section id="gallery">
     <div class="gallery-content">
       <span class="section-eyebrow" data-aos="fade-up">Moments</span>
@@ -451,13 +452,14 @@
     </div>
   </section>
 
-  <!-- Lightbox -->
+  [Lightbox]
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
     <button type="button" class="lightbox__close" aria-label="Close photo viewer">&times;</button>
     <button type="button" class="lightbox__nav lightbox__nav--prev" aria-label="Previous photo"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
     <img class="lightbox__img" src="" alt="" />
     <button type="button" class="lightbox__nav lightbox__nav--next" aria-label="Next photo"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
   </div>
+  -->
 
   <!-- ===== FOOTER ===== -->
   <footer>

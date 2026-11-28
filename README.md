@@ -22,7 +22,7 @@ og-image.jpg   (1200×630 link-preview image)
 
 ## Before publishing
 
-1. **Site URL:** in `index.html`, replace every `https://faiz-shihana.example.com/` (canonical, `og:url`, `og:image`, `twitter:image`) with the real URL. WhatsApp requires absolute URLs for the preview image.
+1. **Site URL:** in `index.html`, the URLs (canonical, `og:url`, `og:image`, `twitter:image`) point to `https://faiz-shihana.vercel.app/`; update them if the domain changes. WhatsApp requires absolute URLs for the preview image.
 2. **Photos:** replace `assets/images/gallery/gallery-01…06.jpg` with the couple's photos (same names, ~1200px wide JPG; tiles are cropped to 4:3, so keep faces near the centre). To show a couple photo in the "Groom & Bride" section, replace the `.couple-monogram` div in `index.html` with an `<img>` (instructions are in the HTML comment).
 3. **Map:** the *View Map* buttons use a Google Maps search for "Palladium Convention Center Kanhangad". For a precise pin, paste the venue's Google Maps share link into the two `href`s.
 
