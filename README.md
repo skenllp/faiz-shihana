@@ -4,7 +4,7 @@ A luxury Muslim wedding invitation built with pure HTML5, CSS3 and vanilla JavaS
 
 ## Details
 
-- **Bride:** Shihana, D/o Muhammed Saeed & Sabira — Safa Marwa House, Kalluravi, Kanhangad
+- **Bride:** Shihana Saeed, D/o Muhammed Saeed & Sabira — Safa Marwa House, Kalluravi, Kanhangad
 - **Groom:** Faiz Mangool, S/o Hameed Mangool & Kadeeja — Fazil Manzil, Vadakaramukku, Kanhangad
 - **Nikah Ceremony:** Sunday, 10 January 2027, 4:00 PM — Palladium Convention Center, Kanhangad
 
