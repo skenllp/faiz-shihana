@@ -1,11 +1,11 @@
-# Faiz & Shihana — Nikah Invitation Website
+# Shihana & Faiz — Nikah Invitation Website
 
 A luxury Muslim wedding invitation built with pure HTML5, CSS3 and vanilla JavaScript. Static — works on GitHub Pages, Vercel, Netlify, etc.
 
 ## Details
 
-- **Groom:** Faiz Mangool, S/o Hameed Mangool & Kadeeja — Fazil Manzil, Vadakaramukku, Kanhangad
 - **Bride:** Shihana, D/o Muhammed Saeed & Sabira — Safa Marwa House, Kalluravi, Kanhangad
+- **Groom:** Faiz Mangool, S/o Hameed Mangool & Kadeeja — Fazil Manzil, Vadakaramukku, Kanhangad
 - **Nikah Ceremony:** Sunday, 10 January 2027, 4:00 PM — Palladium Convention Center, Kanhangad
 
 ## Structure
