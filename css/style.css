@@ -1253,10 +1253,10 @@ body.gate-active {
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(60, 20, 30, 0.55) 0%,
-    rgba(60, 20, 30, 0.30) 30%,
-    rgba(80, 30, 40, 0.50) 60%,
-    rgba(40, 15, 22, 0.92) 100%
+    rgba(60, 20, 30, 0.50) 0%,
+    rgba(60, 20, 30, 0.38) 30%,
+    rgba(60, 20, 30, 0.66) 58%,
+    rgba(40, 15, 22, 0.93) 100%
   );
 }
 
@@ -1691,3 +1691,8 @@ body.gate-active {
 
 /* Keyboard focus visibility */
 a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+/* Opening photo: keep the couple's faces in the upper part on wide screens, text sits below them */
+@media (min-width: 900px) {
+  .gate-image img { object-position: center 33%; }
+}
